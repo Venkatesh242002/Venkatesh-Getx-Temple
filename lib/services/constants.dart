@@ -1,10 +1,8 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:lekra/main.dart';
 import 'package:lekra/services/route_helper.dart';
 import 'package:lekra/services/theme.dart';
-import 'package:lekra/views/base/custom_toast.dart';
 import 'package:page_transition/page_transition.dart';
 import 'package:toastification/toastification.dart';
 

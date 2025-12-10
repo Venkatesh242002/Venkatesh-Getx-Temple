@@ -4,13 +4,18 @@ import 'package:google_fonts/google_fonts.dart';
 
 // Color primaryColor = const Color(0xFF941f37);
 // Color secondaryColor = const Color(0xFF941f37).withOpacity(.47);
-Color primaryColor = const Color(0xFFE85D5A);
+const Color primaryColor = const Color(0xFFE85D5A);
 Color secondaryColor = const Color(0xFFF5F0BB);
 Color backgroundDark = const Color(0xff231F20);
 Color backgroundLight = const Color(0xffffffff);
 
 
+
+
+
 const Color black = Colors.black;
+
+const Color white  = Colors.black;
 
 
 const Color textPrimary = Color(0xff000000);
