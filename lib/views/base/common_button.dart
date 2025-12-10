@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:lekra/services/theme.dart';
 
 enum ButtonType { primary, secondary, tertiary }
 
@@ -18,24 +19,28 @@ class CustomButton extends StatelessWidget {
     this.elevation = 0,
     this.fontSize = 16,
     this.textStyle,
-  })  : assert(title == null || child == null, 'Cannot provide both a title and a child\n'),
+    this.borderColor,
+  })  : assert(title == null || child == null,
+            'Cannot provide both a title and a child\n'),
         super(key: key);
 
-  const CustomButton.tertiary({
-    Key? key,
-    this.title,
-    this.child,
-    this.type = ButtonType.tertiary,
-    required this.onTap,
-    this.disabledColor,
-    this.color,
-    this.height = 45,
-    this.isLoading = false,
-    this.radius = 6,
-    this.elevation = 0,
-    this.fontSize,
-    this.textStyle
-  })  : assert(title == null || child == null, 'Cannot provide both a title and a child\n'),
+  const CustomButton.tertiary(
+      {Key? key,
+      this.title,
+      this.child,
+      this.type = ButtonType.tertiary,
+      required this.onTap,
+      this.disabledColor,
+      this.color,
+      this.height = 45,
+      this.isLoading = false,
+      this.radius = 6,
+      this.elevation = 0,
+      this.fontSize,
+      this.textStyle,
+      this.borderColor})
+      : assert(title == null || child == null,
+            'Cannot provide both a title and a child\n'),
         super(key: key);
 
   ///Button Title text
@@ -55,6 +60,7 @@ class CustomButton extends StatelessWidget {
 
   ///Button Color
   final Color? color;
+  final Color? borderColor;
 
   ///Button Height
   final double? height;
@@ -73,6 +79,7 @@ class CustomButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final _borderColor = borderColor ?? primaryColor;
     if (type == ButtonType.primary) {
       return MaterialButton(
         onPressed: isLoading ? null : onTap,
@@ -86,8 +93,8 @@ class CustomButton extends StatelessWidget {
         color: color ?? Theme.of(context).primaryColor,
         disabledColor: disabledColor ?? Theme.of(context).disabledColor,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(radius),
-        ),
+            borderRadius: BorderRadius.circular(radius),
+            side: BorderSide(color: _borderColor)),
         child: Center(
           child: Builder(
             builder: (context) {
@@ -100,14 +107,16 @@ class CustomButton extends StatelessWidget {
 
               return child ??
                   Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 10),
+                    padding:
+                        const EdgeInsets.symmetric(horizontal: 5, vertical: 10),
                     child: Text(
                       title!,
                       textAlign: TextAlign.center,
-                      style: textStyle ?? GoogleFonts.montserrat(
-                        color: Colors.white,
-                        fontSize: fontSize,
-                      ),
+                      style: textStyle ??
+                          GoogleFonts.montserrat(
+                            color: Colors.white,
+                            fontSize: fontSize,
+                          ),
                     ),
                   );
             },
@@ -128,7 +137,7 @@ class CustomButton extends StatelessWidget {
         disabledColor: disabledColor ?? Theme.of(context).disabledColor,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(radius),
-          side: BorderSide(color: Theme.of(context).primaryColor),
+          side: BorderSide(color: _borderColor),
         ),
         child: Center(
           child: Builder(
@@ -142,14 +151,16 @@ class CustomButton extends StatelessWidget {
 
               return child ??
                   Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 10),
+                    padding:
+                        const EdgeInsets.symmetric(horizontal: 5, vertical: 10),
                     child: Text(
                       title!,
                       textAlign: TextAlign.center,
-                      style: textStyle ?? GoogleFonts.montserrat(
-                        color: Theme.of(context).primaryColor,
-                        fontSize: fontSize,
-                      ),
+                      style: textStyle ??
+                          GoogleFonts.montserrat(
+                            color: Theme.of(context).primaryColor,
+                            fontSize: fontSize,
+                          ),
                     ),
                   );
             },
@@ -175,9 +186,10 @@ class CustomButton extends StatelessWidget {
               child: Text(
                 title!,
                 textAlign: TextAlign.center,
-                style: textStyle ?? Theme.of(context).textTheme.labelLarge!.copyWith(
-                      fontSize: fontSize,
-                    ),
+                style: textStyle ??
+                    Theme.of(context).textTheme.labelLarge!.copyWith(
+                          fontSize: fontSize,
+                        ),
               ),
             );
           },

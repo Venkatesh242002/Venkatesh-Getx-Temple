@@ -8,6 +8,7 @@ class CustomDecoration {
   static InputDecoration inputDecoration({
     Widget? icon,
     String? prefixText,
+    TextStyle? prefixStyle,
     String? label,
     String? hint,
     TextStyle? hintStyle,
@@ -17,13 +18,21 @@ class CustomDecoration {
     Color bgColor = Colors.transparent,
     double borderRadius = 12.0,
     double borderWidth = .5,
-    EdgeInsetsGeometry contentPadding = const EdgeInsets.fromLTRB(20, 10, 20, 13),
+    EdgeInsetsGeometry contentPadding =
+        const EdgeInsets.fromLTRB(20, 10, 20, 13),
   }) {
-    assert(prefixText == null || icon == null, "Strings are equal So this message is been displayed!!");
+    prefixStyle ??= GoogleFonts.montserrat(
+      fontSize: 16,
+      fontWeight: FontWeight.w400,
+      color: textSecondary,
+    );
+    assert(prefixText == null || icon == null,
+        "Strings are equal So this message is been displayed!!");
 
     return InputDecoration(
       fillColor: bgColor,
       filled: true,
+      
       enabledBorder: OutlineInputBorder(
         borderRadius: BorderRadius.circular(borderRadius),
         borderSide: BorderSide(color: borderColor, width: borderWidth),
@@ -67,11 +76,7 @@ class CustomDecoration {
                       children: [
                         Text(
                           prefixText,
-                          style: GoogleFonts.montserrat(
-                            fontSize: 16,
-                            fontWeight: FontWeight.w400,
-                            color: textSecondary,
-                          ),
+                          style: prefixStyle,
                         ),
                       ],
                     ),
@@ -99,7 +104,8 @@ class CustomDecoration {
             fontWeight: FontWeight.w400,
             color: textSecondary,
           ),
-      floatingLabelBehavior: floating ? FloatingLabelBehavior.always : FloatingLabelBehavior.auto,
+      floatingLabelBehavior:
+          floating ? FloatingLabelBehavior.always : FloatingLabelBehavior.auto,
       contentPadding: contentPadding,
     );
   }
@@ -166,7 +172,8 @@ class CustomDecoration {
             fontWeight: FontWeight.w400,
             color: textSecondary,
           ),
-      floatingLabelBehavior: floating ? FloatingLabelBehavior.always : FloatingLabelBehavior.never,
+      floatingLabelBehavior:
+          floating ? FloatingLabelBehavior.always : FloatingLabelBehavior.never,
       // contentPadding: const EdgeInsets.fromLTRB(12, 25, 12, 20),
     );
   }

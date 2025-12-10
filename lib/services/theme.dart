@@ -16,6 +16,8 @@ Color backgroundLight = const Color(0xffffffff);
 const Color black = Colors.black;
 
 const Color white  = Colors.black;
+Color grey = const Color(0xFF999999);
+Color greyText = const Color(0xFF5C5B5B);
 
 
 const Color textPrimary = Color(0xff000000);
