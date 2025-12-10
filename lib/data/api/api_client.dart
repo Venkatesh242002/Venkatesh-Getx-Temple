@@ -14,6 +14,7 @@ class ApiClient extends GetConnect implements GetxService {
   final SharedPreferences sharedPreferences;
 
   String? token;
+
   Map<String, String>? _mainHeaders;
 
   ApiClient({required this.appBaseUrl, required this.sharedPreferences}) {
@@ -102,7 +103,10 @@ class ApiClient extends GetConnect implements GetxService {
         decoder: decoder,
         uploadProgress: uploadProgress,
       );
-      log('====> GetX Response: [${response.statusCode}] $uri\n${response.bodyString}',
+      log(
+          '====> GetX Response: [${response.statusCode}] $uri\n${[
+            name
+          ]}${response.bodyString}',
           name: name);
       response = handleResponse(response);
       log('====> GetX Response: [${response.statusCode}] $uri');
