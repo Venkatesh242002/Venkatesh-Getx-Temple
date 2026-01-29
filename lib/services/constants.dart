@@ -1,3 +1,5 @@
+// ignore_for_file: no_leading_underscores_for_local_identifiers
+
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:lekra/main.dart';
@@ -8,11 +10,14 @@ import 'package:toastification/toastification.dart';
 
 class PriceConverter {
   static convert(price) {
-    return '₹ ${double.parse('$price').toStringAsFixed(2)}';
+    num _cleanPrice = price.replaceAll(',', '');
+
+    return '₹ ${double.parse('$_cleanPrice').toStringAsFixed(2)}';
   }
 
   static convertRound(price) {
-    return '₹ ${double.parse('$price').toInt()}';
+    num _cleanPrice = price.replaceAll(',', '');
+    return '₹ ${double.parse('$_cleanPrice').toInt()}';
   }
 
   static convertToNumberFormat(num price) {
