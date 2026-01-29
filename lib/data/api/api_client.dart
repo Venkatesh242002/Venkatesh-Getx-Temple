@@ -43,7 +43,7 @@ class ApiClient extends GetConnect implements GetxService {
     };
   }
 
-  Future<Response> getData(
+ Future<Response> getData(
     String uri,
     String name, {
     Map<String, dynamic>? query,
