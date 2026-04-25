@@ -1,8 +1,8 @@
 import 'dart:developer';
 
 import 'package:flutter/material.dart';
-import 'package:lekra/services/constants.dart';
-import 'package:lekra/services/theme.dart';
+import 'package:vlr/services/constants.dart';
+import 'package:vlr/services/theme.dart';
 import 'package:onesignal_flutter/onesignal_flutter.dart';
 import 'package:toastification/toastification.dart';
 

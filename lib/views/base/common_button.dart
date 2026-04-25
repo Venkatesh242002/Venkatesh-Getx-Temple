@@ -1,6 +1,6 @@
 // import 'package:flutter/material.dart';
 // import 'package:google_fonts/google_fonts.dart';
-// import 'package:lekra/services/theme.dart';
+// import 'package:vlr/services/theme.dart';
 
 // enum ButtonType { primary, secondary, tertiary }
 
@@ -201,7 +201,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:lekra/services/theme.dart';
+import 'package:vlr/services/theme.dart';
 
 enum ButtonType { primary, secondary, tertiary }
 

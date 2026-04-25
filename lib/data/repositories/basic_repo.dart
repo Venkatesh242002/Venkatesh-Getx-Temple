@@ -1,4 +1,4 @@
-import 'package:lekra/data/api/api_client.dart';
+import 'package:vlr/data/api/api_client.dart';
 
 class BasicRepo {
   final ApiClient dioClient;

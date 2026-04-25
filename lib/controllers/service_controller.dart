@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:get/instance_manager.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
-import 'package:lekra/controllers/permission_controller.dart';
+import 'package:vlr/controllers/permission_controller.dart';
 import 'package:permission_handler/permission_handler.dart';
 
 import '../views/base/custom_toast.dart';

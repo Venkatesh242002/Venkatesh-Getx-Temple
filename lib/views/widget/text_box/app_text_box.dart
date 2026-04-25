@@ -2,9 +2,9 @@
 
 // import 'package:flutter/material.dart';
 // import 'package:flutter/services.dart';
-// import 'package:lekra/services/constants.dart';
-// import 'package:lekra/services/input_decoration.dart';
-// import 'package:lekra/services/theme.dart';
+// import 'package:vlr/services/constants.dart';
+// import 'package:vlr/services/input_decoration.dart';
+// import 'package:vlr/services/theme.dart';
 
 // class AppTextFieldWithHeading extends StatefulWidget {
 //   final TextEditingController controller;
@@ -158,9 +158,9 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:lekra/services/constants.dart';
-import 'package:lekra/services/input_decoration.dart';
-import 'package:lekra/services/theme.dart';
+import 'package:vlr/services/constants.dart';
+import 'package:vlr/services/input_decoration.dart';
+import 'package:vlr/services/theme.dart';
 
 class AppTextFieldWithHeading extends StatefulWidget {
   final TextEditingController controller;

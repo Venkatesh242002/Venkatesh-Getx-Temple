@@ -1,5 +1,5 @@
 import 'dart:developer';
-import 'package:lekra/services/extensions.dart';
+import 'package:vlr/services/extensions.dart';
 import 'package:onesignal_flutter/onesignal_flutter.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../../services/constants.dart';

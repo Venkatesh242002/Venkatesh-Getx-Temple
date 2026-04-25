@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:lekra/services/extensions.dart';
+import 'package:vlr/services/extensions.dart';
 
 class CustomValidator<T> extends StatelessWidget {
   final Widget Function(FormFieldState<T> field) child;

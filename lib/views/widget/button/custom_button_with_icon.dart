@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
-import 'package:lekra/services/constants.dart';
+import 'package:vlr/services/constants.dart';
 
 class CustomButtonWithIcon extends StatelessWidget {
   final String title;

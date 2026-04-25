@@ -1,7 +1,7 @@
 import 'dart:developer';
 
 import 'package:get/get.dart';
-import 'package:lekra/views/base/custom_toast.dart';
+import 'package:vlr/views/base/custom_toast.dart';
 
 import '../../controllers/auth_controller.dart';
 

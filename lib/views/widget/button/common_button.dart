@@ -1,7 +1,7 @@
 
 import 'package:flutter/material.dart';
-import 'package:lekra/services/constants.dart';
-import 'package:lekra/services/theme.dart';
+import 'package:vlr/services/constants.dart';
+import 'package:vlr/services/theme.dart';
 
 class CommonButton extends StatelessWidget {
   final String title;

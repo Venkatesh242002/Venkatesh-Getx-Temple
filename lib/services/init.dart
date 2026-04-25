@@ -1,6 +1,6 @@
 import 'dart:developer';
 import 'package:get/instance_manager.dart';
-import 'package:lekra/controllers/dashboard_controller.dart';
+import 'package:vlr/controllers/dashboard_controller.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../controllers/auth_controller.dart';
 import '../controllers/permission_controller.dart';
