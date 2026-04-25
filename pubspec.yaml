@@ -57,7 +57,6 @@ dependencies:
   share_plus: ^11.0.0
   package_info_plus: ^8.0.2
   carousel_slider: ^5.1.1
-  flutter_google_places_sdk: ^0.4.2+1
   webview_flutter: ^4.8.0
   connectivity_plus: ^6.0.3
   sms_autofill: ^2.4.1
