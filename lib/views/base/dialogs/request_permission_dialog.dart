@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import '../../../services/extensions.dart';
-import '../common_button.dart';
+import '../custom_button.dart';
 import '../custom_image.dart';
 
 class RequestPermissionDialog extends StatelessWidget {

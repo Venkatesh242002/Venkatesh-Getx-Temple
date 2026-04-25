@@ -4,7 +4,7 @@ import 'package:get/instance_manager.dart';
 import '../../../controllers/dashboard_controller.dart';
 import '../../../services/constants.dart';
 import '../../../services/theme.dart';
-import '../../base/common_button.dart';
+import '../../base/custom_button.dart';
 
 class SignUpScreen extends StatefulWidget {
   const SignUpScreen({super.key});

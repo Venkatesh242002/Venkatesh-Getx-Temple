@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../services/theme.dart';
-import '../common_button.dart';
+import '../custom_button.dart';
 
 showLogoutDialogue({required BuildContext context}) async {
   return await showDialog(

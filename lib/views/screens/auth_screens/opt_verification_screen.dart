@@ -4,7 +4,7 @@ import 'package:pinput/pinput.dart';
 
 import '../../../services/constants.dart';
 import '../../../services/theme.dart';
-import '../../base/common_button.dart';
+import '../../base/custom_button.dart';
 import '../../base/custom_image.dart';
 import '../../base/custom_toast.dart' hide ToastType;
 
