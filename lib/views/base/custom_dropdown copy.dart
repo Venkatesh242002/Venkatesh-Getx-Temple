@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:vlr/services/constants.dart';
 import 'package:vlr/services/theme.dart';
 import 'package:vlr/services/input_decoration.dart';
@@ -51,12 +52,12 @@ class CustomDropDownList<T> extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textStyle = Helper(context).textTheme.bodyMedium?.copyWith(
-          fontSize: 14,
+          fontSize: 14.sp,
           color: black,
         );
     final hintStyleLocal = hintStyle ??
         Helper(context).textTheme.bodyMedium?.copyWith(
-              fontSize: 13,
+              fontSize: 13.sp,
               fontWeight: FontWeight.w400,
               color: greyText,
             );
@@ -75,14 +76,14 @@ class CustomDropDownList<T> extends StatelessWidget {
                       style: Helper(context)
                           .textTheme
                           .bodyMedium
-                          ?.copyWith(fontSize: 16, fontWeight: FontWeight.w600),
+                          ?.copyWith(fontSize: 16.sp, fontWeight: FontWeight.w600),
                     ),
               ),
-              const SizedBox(width: 4),
+               SizedBox(width: 4.w),
               if (isRequired)
-                const Text(
+                 Text(
                   "*",
-                  style: TextStyle(fontSize: 16, color: Colors.red),
+                  style: TextStyle(fontSize: 16.sp, color: Colors.red),
                 ),
             ],
           ),

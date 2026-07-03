@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:vlr/services/constants.dart';
 
@@ -24,9 +25,9 @@ class CustomButtonWithIcon extends StatelessWidget {
     return GestureDetector(
       onTap: onTap,
       child: Container(
-        padding: const EdgeInsets.symmetric(vertical: 13),
+        padding:  EdgeInsets.symmetric(vertical: 13.h),
         decoration: BoxDecoration(
-            color: bgColor, borderRadius: BorderRadius.circular(8)),
+            color: bgColor, borderRadius: BorderRadius.circular(8.r)),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
@@ -35,12 +36,12 @@ class CustomButtonWithIcon extends StatelessWidget {
               colorFilter: iconColor,
             ),
             SizedBox(
-              width: 9,
+              width: 9.w,
             ),
             Text(
               title,
               style: Helper(context).textTheme.bodyMedium?.copyWith(
-                  fontSize: 12, fontWeight: FontWeight.bold, color: titleColor),
+                  fontSize: 12.sp, fontWeight: FontWeight.bold, color: titleColor),
             )
           ],
         ),

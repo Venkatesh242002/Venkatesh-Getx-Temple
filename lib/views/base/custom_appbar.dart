@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../services/extensions.dart';
 import 'custom_image.dart';
@@ -52,15 +53,15 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
       leading: leading,
       title: Builder(builder: (context) {
         if (isHome) {
-          return const CustomImage(
-            height: 35,
+          return  CustomImage(
+            height: 35.h,
             path: Assets.imagesLogo,
           );
         } else {
           if (title != null) {
             return Text(
               title!,
-              style: Theme.of(context).appBarTheme.titleTextStyle?.copyWith(fontSize: 18.0, color: titleColor, fontWeight: fontWeight),
+              style: Theme.of(context).appBarTheme.titleTextStyle?.copyWith(fontSize: 18.0.sp, color: titleColor, fontWeight: fontWeight),
             );
           } else {
             return const SizedBox.shrink();

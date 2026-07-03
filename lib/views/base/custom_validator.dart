@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:vlr/services/extensions.dart';
 
 class CustomValidator<T> extends StatelessWidget {
@@ -17,14 +18,14 @@ class CustomValidator<T> extends StatelessWidget {
           children: [
             child(field),
             if (field.hasError) ...[
-              const SizedBox(height: 6),
+               SizedBox(height: 6.h),
               Row(
                 children: [
-                  const SizedBox(width: 20),
+                   SizedBox(width: 20.w),
                   Text(
                     field.errorText.getIfValid,
                     style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                          fontSize: 11,
+                          fontSize: 11.sp,
                           color: Colors.redAccent,
                           fontWeight: FontWeight.w400,
                         ),

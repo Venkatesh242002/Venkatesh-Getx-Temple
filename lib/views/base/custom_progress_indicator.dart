@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class CustomProgressIndicator extends StatelessWidget {
   const CustomProgressIndicator({Key? key, this.isMini = false, this.color}) : super(key: key);
@@ -9,8 +10,8 @@ class CustomProgressIndicator extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      height: isMini ? 25 : null,
-      width: isMini ? 25 : null,
+      height: isMini ? 25.h : null,
+      width: isMini ? 25.w : null,
       child: CircularProgressIndicator(
         strokeWidth: 2,
         valueColor: AlwaysStoppedAnimation(color ?? Theme.of(context).primaryColor),

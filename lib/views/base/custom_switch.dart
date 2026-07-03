@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:developer';
 
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../services/enums/gender.dart';
 
@@ -91,7 +92,7 @@ class _CustomSwitchState<T> extends State<CustomSwitch<T>> {
                   alignment: _alignment,
                   duration: const Duration(milliseconds: 200),
                   child: Container(
-                    height: 30,
+                    height: 30.h,
                     width: (constraints.maxWidth) / widget.items.length,
                     decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(widget.radius ?? 8),
@@ -121,16 +122,16 @@ class _CustomSwitchState<T> extends State<CustomSwitch<T>> {
                             }
                           },
                           child: Container(
-                            height: 30,
+                            height: 30.h,
                             decoration: BoxDecoration(
-                              borderRadius: BorderRadius.circular(8),
+                              borderRadius: BorderRadius.circular(8.r),
                             ),
                             child: Center(
                               child: Text(
                                 widget.items[i].runtimeType == Gender ? (widget.items[i] as Gender).value : widget.items[i].toString(),
                                 style: Theme.of(context).textTheme.displayMedium!.copyWith(
                                       color: _selectedItem1 == widget.items[i] ? Colors.white : null,
-                                      fontSize: 16.0,
+                                      fontSize: 16.0.sp,
                                     ),
                               ),
                             ),

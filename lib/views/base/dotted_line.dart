@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class DottedLine extends StatelessWidget {
   const DottedLine({super.key, this.dashHeight = 1, this.color = Colors.black, this.dashWidth = 6, this.isVertical = false});
@@ -20,8 +21,8 @@ class DottedLine extends StatelessWidget {
             direction: Axis.horizontal,
             children: List.generate(dashCount, (_) {
               return SizedBox(
-                width: dashWidth,
-                height: dashHeight,
+                width: dashWidth.w,
+                height: dashHeight.h,
                 child: DecoratedBox(
                   decoration: BoxDecoration(color: color),
                 ),

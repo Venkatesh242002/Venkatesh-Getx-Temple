@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class ScaffoldSnackBar {
   ScaffoldSnackBar(this._context);
@@ -24,7 +25,7 @@ class ScaffoldSnackBar {
           ),
           // backgroundColor: Theme.of(_context).primaryColor.withOpacity(.8),
           elevation: 0,
-          padding: const EdgeInsets.symmetric(vertical: 20, horizontal: 30),
+          padding:  EdgeInsets.symmetric(vertical: 20.h, horizontal: 30.w),
           behavior: SnackBarBehavior.fixed,
         ),
       );

@@ -1,5 +1,6 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../generated/assets.dart';
 import '../../services/constants.dart';
@@ -60,8 +61,8 @@ class CustomImage extends StatelessWidget {
               return _CustomAssetImage(
                 path: path,
                 fit: fit,
-                height: height,
-                width: width,
+                height: height?.h,
+                width: width?.w,
                 color: color,
                 alignment: alignment ?? Alignment.center,
               );
@@ -75,8 +76,8 @@ class CustomImage extends StatelessWidget {
 
             return CachedNetworkImage(
               imageUrl: url.url,
-              height: height,
-              width: width,
+              height: height?.h,
+              width: width?.w,
               fit: fit,
               placeholderFadeInDuration: const Duration(seconds: 1),
               alignment: alignment ?? Alignment.center,
@@ -87,8 +88,8 @@ class CustomImage extends StatelessWidget {
                     alignment: Alignment.center,
                     child: Image.asset(
                       placeholder != null ? placeholder! : Assets.imagesShimmer,
-                      height: height,
-                      width: width,
+                      height: height?.h,
+                      width: width?.w,
                       fit: fit,
                     ),
                   ),
@@ -98,8 +99,8 @@ class CustomImage extends StatelessWidget {
                 // log('$stackTrace', name: "stackTrace");
                 return Image.asset(
                   onError != null ? onError! : Assets.imagesPlaceholder,
-                  height: height,
-                  width: width,
+                  height: height?.h,
+                  width: width?.w,
                   fit: fit,
                   color: color,
                 );
@@ -135,8 +136,8 @@ class _CustomAssetImage extends StatelessWidget {
     return Image(
       image: AssetImage(path),
       fit: fit,
-      height: height,
-      width: width,
+      height: height?.h,
+      width: width?.w,
       color: color,
       alignment: alignment ?? Alignment.center,
     );

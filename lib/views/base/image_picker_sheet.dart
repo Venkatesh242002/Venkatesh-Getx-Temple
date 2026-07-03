@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import '../../controllers/service_controller.dart';
@@ -12,10 +13,10 @@ getImageBottomSheet(context) {
     enableDrag: false,
     backgroundColor: Colors.transparent,
     isDismissible: true,
-    shape: const RoundedRectangleBorder(
+    shape:  RoundedRectangleBorder(
       borderRadius: BorderRadius.only(
-        topRight: Radius.circular(10),
-        topLeft: Radius.circular(10),
+        topRight: Radius.circular(10.r),
+        topLeft: Radius.circular(10.r),
       ),
     ),
     builder: (context) {

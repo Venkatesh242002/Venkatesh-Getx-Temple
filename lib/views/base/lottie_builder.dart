@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lottie/lottie.dart';
 
 import '../../services/extensions.dart';
@@ -62,8 +63,8 @@ class _CustomLottieState extends State<CustomLottie> with SingleTickerProviderSt
       return Lottie.asset(
         widget.assetLottie!,
         repeat: widget.repeat,
-        height: widget.height,
-        width: widget.width,
+        height: widget.height?.h,
+        width: widget.width?.w,
         animate: widget.animate,
         fit: widget.fit,
         controller: lottieController,
@@ -76,8 +77,8 @@ class _CustomLottieState extends State<CustomLottie> with SingleTickerProviderSt
       return Lottie.network(
         widget.networkLottie!,
         repeat: widget.repeat,
-        height: widget.height,
-        width: widget.width,
+        height: widget.height?.h,
+        width: widget.width?.w,
         animate: widget.animate,
         fit: widget.fit,
         controller: lottieController,

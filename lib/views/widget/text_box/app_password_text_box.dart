@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:vlr/services/constants.dart';
 import 'package:vlr/services/input_decoration.dart';
 import 'package:vlr/services/theme.dart';
@@ -31,7 +32,7 @@ class _AppPasswordTextBoxState extends State<AppPasswordTextBox> {
             style: Helper(context)
                 .textTheme
                 .bodyMedium
-                ?.copyWith(fontSize: 16, fontWeight: FontWeight.w600),
+                ?.copyWith(fontSize: 16.sp, fontWeight: FontWeight.w600),
           ),
           const SizedBox(height: 7),
         ],
@@ -39,9 +40,9 @@ class _AppPasswordTextBoxState extends State<AppPasswordTextBox> {
           controller: widget.passwordController,
           obscureText: widget.obscureShow ? obscureText : false,
           decoration: CustomDecoration.inputDecoration(
-            icon: const Icon(
+            icon:  Icon(
               Icons.lock_outline,
-              size: 18,
+              size: 18.sp,
             ),
             suffix: widget.obscureShow
                 ? IconButton(
@@ -55,13 +56,13 @@ class _AppPasswordTextBoxState extends State<AppPasswordTextBox> {
                           ? Icons.visibility_sharp
                           : Icons.visibility_off_sharp,
                       color: grey,
-                      size: 20,
+                      size: 20.sp,
                     ),
                   )
                 : const SizedBox(),
             bgColor: grey.withValues(alpha: 0.1),
             hintStyle: Helper(context).textTheme.bodyMedium?.copyWith(
-                  fontSize: 13,
+                  fontSize: 13.sp,
                   fontWeight: FontWeight.w400,
                   color: greyText,
                 ),

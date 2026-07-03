@@ -1,6 +1,7 @@
 // ignore_for_file: library_private_types_in_public_api
 
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import 'custom_appbar.dart';
 import 'custom_image.dart';
@@ -65,9 +66,9 @@ class _ImageGalleryState extends State<ImageGallery> {
                       controller.previousPage(duration: const Duration(milliseconds: 500), curve: Curves.ease);
                     },
                     child: Container(
-                      height: 70,
-                      width: 50,
-                      color: Colors.grey.withOpacity(0.5),
+                      height: 70.h,
+                      width: 50.w,
+                      color: Colors.grey.withValues(alpha:  0.5),
                       child: const Icon(
                         Icons.arrow_back_ios,
                         color: Colors.white,
@@ -85,9 +86,9 @@ class _ImageGalleryState extends State<ImageGallery> {
                       controller.nextPage(duration: const Duration(milliseconds: 500), curve: Curves.ease);
                     },
                     child: Container(
-                      height: 70,
-                      width: 50,
-                      color: Colors.grey.withOpacity(0.5),
+                      height: 70.h,
+                      width: 50.w,
+                      color: Colors.grey.withValues(alpha: 0.5),
                       child: const Icon(
                         Icons.arrow_forward_ios,
                         color: Colors.white,

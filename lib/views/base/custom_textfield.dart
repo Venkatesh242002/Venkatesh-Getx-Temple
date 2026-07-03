@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 @Deprecated("Do Not Use this Widget, instead use TextField from Flutter")
 class CustomTextField extends StatelessWidget {
@@ -38,7 +39,7 @@ class CustomTextField extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ClipRRect(
-      borderRadius: BorderRadius.circular(10),
+      borderRadius: BorderRadius.circular(10.r),
       child: TextFormField(
         obscureText: obscure ?? false,
         controller: controller,
@@ -60,33 +61,33 @@ class CustomTextField extends StatelessWidget {
         textInputAction: TextInputAction.next,
         decoration: InputDecoration(
           suffixIcon: Padding(
-            padding: const EdgeInsets.only(
-              right: 5,
+            padding:  EdgeInsets.only(
+              right: 5.r,
             ),
             child: suffixIcon,
           ),
           prefix: Padding(
-            padding: const EdgeInsets.only(
-              right: 5,
+            padding:  EdgeInsets.only(
+              right: 5.r,
             ),
             child: prefixWidget,
           ),
-          prefixIconConstraints: const BoxConstraints(
-            maxHeight: 25,
-            maxWidth: 25,
+          prefixIconConstraints:  BoxConstraints(
+            maxHeight: 25.h,
+            maxWidth: 25.w,
           ),
-          suffixIconConstraints: const BoxConstraints(
-            maxHeight: 25,
-            maxWidth: 25,
+          suffixIconConstraints:  BoxConstraints(
+            maxHeight: 25.h,
+            maxWidth: 25.w,
           ),
           hintText: hindText,
           hintStyle: Theme.of(context).textTheme.bodyMedium!.copyWith(
                 color: Theme.of(context).hintColor,
               ),
-          contentPadding: const EdgeInsets.symmetric(vertical: 10, horizontal: 10),
+          contentPadding:  EdgeInsets.symmetric(vertical: 10.h, horizontal: 10.w),
           filled: true,
           focusedBorder: OutlineInputBorder(
-            borderRadius: BorderRadius.circular(10),
+            borderRadius: BorderRadius.circular(10.r),
             borderSide: BorderSide(color: Theme.of(context).primaryColor),
           ),
           fillColor: Colors.grey.shade100,

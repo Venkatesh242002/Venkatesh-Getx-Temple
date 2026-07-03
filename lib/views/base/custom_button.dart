@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:vlr/services/theme.dart';
 
@@ -83,8 +84,8 @@ class CustomButton extends StatelessWidget {
     if (type == ButtonType.primary) {
       return MaterialButton(
         onPressed: isLoading ? null : onTap,
-        height: height,
-        minWidth: 80,
+        height: height?.h,
+        minWidth: 80.w,
         elevation: elevation,
         focusElevation: 0,
         highlightElevation: 0,
@@ -108,14 +109,14 @@ class CustomButton extends StatelessWidget {
               return child ??
                   Padding(
                     padding:
-                        const EdgeInsets.symmetric(horizontal: 5, vertical: 10),
+                         EdgeInsets.symmetric(horizontal: 5.w, vertical: 10.h),
                     child: Text(
                       title!,
                       textAlign: TextAlign.center,
                       style: textStyle ??
                           GoogleFonts.montserrat(
                             color: Colors.white,
-                            fontSize: fontSize,
+                            fontSize: fontSize?.sp,
                           ),
                     ),
                   );
@@ -126,8 +127,8 @@ class CustomButton extends StatelessWidget {
     } else if (type == ButtonType.secondary) {
       return MaterialButton(
         onPressed: isLoading ? null : onTap,
-        height: height,
-        minWidth: 80,
+        height: height?.h,
+        minWidth: 80.w,
         elevation: elevation,
         focusElevation: 0,
         highlightElevation: 0,
@@ -152,14 +153,14 @@ class CustomButton extends StatelessWidget {
               return child ??
                   Padding(
                     padding:
-                        const EdgeInsets.symmetric(horizontal: 5, vertical: 10),
+                         EdgeInsets.symmetric(horizontal: 5.w, vertical: 10.h),
                     child: Text(
                       title!,
                       textAlign: TextAlign.center,
                       style: textStyle ??
                           GoogleFonts.montserrat(
                             color: Theme.of(context).primaryColor,
-                            fontSize: fontSize,
+                            fontSize: fontSize?.sp,
                           ),
                     ),
                   );
@@ -182,13 +183,13 @@ class CustomButton extends StatelessWidget {
               return child!;
             }
             return Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 10),
+              padding:  EdgeInsets.symmetric(horizontal: 10.w),
               child: Text(
                 title!,
                 textAlign: TextAlign.center,
                 style: textStyle ??
                     Theme.of(context).textTheme.labelLarge!.copyWith(
-                          fontSize: fontSize,
+                          fontSize: fontSize?.sp,
                         ),
               ),
             );

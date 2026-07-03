@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 
 import '../../services/input_decoration.dart';
@@ -39,11 +40,11 @@ class _DropDownKillerState<T> extends State<DropDownKiller<T>> {
         centerTitle: true,
       ),
       body: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 20.0),
+        padding:  EdgeInsets.symmetric(horizontal: 20.0.w),
         child: Column(
           children: [
             Padding(
-              padding: const EdgeInsets.symmetric(vertical: 15.0),
+              padding:  EdgeInsets.symmetric(vertical: 15.0.h),
               child: TextFormField(
                 controller: textEditingController,
                 onChanged: onSearched,
@@ -57,9 +58,9 @@ class _DropDownKillerState<T> extends State<DropDownKiller<T>> {
                 itemCount: searched ? searchedList.length : widget.data.length,
                 itemBuilder: (context, int index) {
                   return ListTile(
-                    leading: const Icon(
+                    leading:  Icon(
                       Icons.circle,
-                      size: 12,
+                      size: 12.sp,
                     ),
                     title: Text(
                       searched ? searchedList[index].toString() : widget.data[index].toString(),

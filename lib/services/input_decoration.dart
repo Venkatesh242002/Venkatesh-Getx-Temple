@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import '../views/base/custom_image.dart';
@@ -22,7 +23,7 @@ class CustomDecoration {
         const EdgeInsets.fromLTRB(20, 10, 20, 13),
   }) {
     prefixStyle ??= GoogleFonts.montserrat(
-      fontSize: 16,
+      fontSize: 16.sp,
       fontWeight: FontWeight.w400,
       color: textSecondary,
     );
@@ -35,11 +36,11 @@ class CustomDecoration {
       
       enabledBorder: OutlineInputBorder(
         borderRadius: BorderRadius.circular(borderRadius),
-        borderSide: BorderSide(color: borderColor, width: borderWidth),
+        borderSide: BorderSide(color: borderColor, width: borderWidth.w),
       ),
       disabledBorder: OutlineInputBorder(
         borderRadius: BorderRadius.circular(borderRadius),
-        borderSide: BorderSide(color: borderColor, width: borderWidth),
+        borderSide: BorderSide(color: borderColor, width: borderWidth.w),
       ),
       focusedBorder: OutlineInputBorder(
         borderRadius: BorderRadius.circular(borderRadius),
@@ -54,7 +55,7 @@ class CustomDecoration {
         borderSide: const BorderSide(color: Colors.red, width: 0.6),
       ),
       errorStyle: GoogleFonts.montserrat(
-        fontSize: 10,
+        fontSize: 10.sp,
         fontWeight: FontWeight.w400,
         letterSpacing: 0.5,
         color: Colors.red,
@@ -66,9 +67,9 @@ class CustomDecoration {
                   return icon;
                 } else if (prefixText != null) {
                   return Padding(
-                    padding: const EdgeInsets.only(
-                      left: 20.0,
-                      right: 10.0,
+                    padding:  EdgeInsets.only(
+                      left: 20.0.h,
+                      right: 10.0.h,
                     ),
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,
@@ -91,7 +92,7 @@ class CustomDecoration {
           ? Text(
               label,
               style: GoogleFonts.montserrat(
-                fontSize: 16,
+                fontSize: 16.sp,
                 fontWeight: FontWeight.w400,
                 color: textPrimary,
               ),
@@ -100,7 +101,7 @@ class CustomDecoration {
       hintText: hint,
       hintStyle: hintStyle ??
           GoogleFonts.montserrat(
-            fontSize: 16,
+            fontSize: 16.sp,
             fontWeight: FontWeight.w400,
             color: textSecondary,
           ),
@@ -122,34 +123,34 @@ class CustomDecoration {
       fillColor: Colors.white,
       filled: filled,
       enabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(12.r),
         borderSide: BorderSide(color: Theme.of(context).primaryColor, width: 2),
       ),
       disabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(12.r),
         borderSide: BorderSide(color: Theme.of(context).primaryColor, width: 2),
       ),
       focusedBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(12.r),
         borderSide: BorderSide(color: Theme.of(context).primaryColor, width: 2),
       ),
       errorBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(12.r),
         borderSide: const BorderSide(color: Colors.redAccent, width: 0.4),
       ),
       focusedErrorBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(12.r),
         borderSide: const BorderSide(color: Colors.redAccent, width: 0.4),
       ),
       prefixIcon: icon != null
           ? SizedBox(
-              width: 48,
-              height: 48,
+              width: 48.w,
+              height: 48.h,
               child: Center(
                 child: CustomImage(
                   path: icon,
-                  height: 16,
-                  width: 16,
+                  height: 16.h,
+                  width: 16.w,
                 ),
               ),
             )
@@ -159,7 +160,7 @@ class CustomDecoration {
               label,
               // textAlign: TextAlign.center,
               style: GoogleFonts.montserrat(
-                fontSize: 16,
+                fontSize: 16.sp,
                 fontWeight: FontWeight.w400,
                 color: textPrimary,
               ),
@@ -168,7 +169,7 @@ class CustomDecoration {
       hintText: label,
       hintStyle: hintStyle ??
           GoogleFonts.montserrat(
-            fontSize: 16,
+            fontSize: 16.sp,
             fontWeight: FontWeight.w400,
             color: textSecondary,
           ),

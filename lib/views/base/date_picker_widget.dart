@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class CustomDatePicker extends StatelessWidget {
   const CustomDatePicker({
@@ -31,7 +32,7 @@ class CustomDatePicker extends StatelessWidget {
                 data: Theme.of(context).copyWith(
                   textTheme: TextTheme(
                     headlineMedium: Theme.of(context).textTheme.titleMedium?.copyWith(
-                          fontSize: 20.0,
+                          fontSize: 20.0.sp,
                         ),
                   ),
                   colorScheme: ColorScheme.light(
@@ -58,7 +59,7 @@ class CustomDatePicker extends StatelessWidget {
                     data: Theme.of(context).copyWith(
                       textTheme: TextTheme(
                         headlineMedium: Theme.of(context).textTheme.titleMedium?.copyWith(
-                              fontSize: 20.0,
+                              fontSize: 20.0.sp,
                             ),
                       ),
                       colorScheme: ColorScheme.light(

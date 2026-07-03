@@ -1,6 +1,7 @@
 import 'package:custom_refresh_indicator/custom_refresh_indicator.dart' show CustomRefreshIndicator, IndicatorController;
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class CustomRefresh extends StatefulWidget {
   final Widget child;
@@ -54,7 +55,7 @@ class _CustomRefreshState extends State<CustomRefresh> with SingleTickerProvider
                 final containerHeight = controller.value * _indicatorSize;
                 return Container(
                   alignment: Alignment.center,
-                  height: containerHeight,
+                  height: containerHeight.h,
                   decoration: BoxDecoration(
                     color: widget.backgroundColor ?? Colors.white,
                   ),
@@ -66,8 +67,8 @@ class _CustomRefreshState extends State<CustomRefresh> with SingleTickerProvider
                           shape: BoxShape.circle,
                         ),
                         child: SizedBox(
-                          height: 30,
-                          width: 30,
+                          height: 30.h,
+                          width: 30.w,
                           child: CircularProgressIndicator(
                             strokeWidth: 2,
                             valueColor: AlwaysStoppedAnimation(
