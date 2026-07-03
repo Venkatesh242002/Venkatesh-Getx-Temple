@@ -1,6 +1,7 @@
 import 'dart:developer';
 
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:vlr/services/constants.dart';
 import 'package:vlr/services/theme.dart';
 import 'package:onesignal_flutter/onesignal_flutter.dart';
@@ -70,14 +71,25 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
 
   @override
   Widget build(BuildContext context) {
+    // log("Height : ${MediaQuery.of(context).size.height}");
+    // log("weight : ${MediaQuery.of(context).size.width}");
+
     return ToastificationWrapper(
-      child: MaterialApp(
-        title: AppConstants.appName,
-        navigatorKey: navigatorKey,
-        themeMode: ThemeMode.light,
-        theme: CustomTheme.light,
-        debugShowCheckedModeBanner: false,
-        home: const SplashScreen(),
+      child: ScreenUtilInit(
+        designSize: Size(432.0, 960.0),
+        minTextAdapt: true,
+        // splitScreenMode: true,
+        builder: (_, child) {
+          return MaterialApp(
+            title: AppConstants.appName,
+            navigatorKey: navigatorKey,
+            themeMode: ThemeMode.light,
+            theme: CustomTheme.light,
+            debugShowCheckedModeBanner: false,
+            home: child,
+          );
+        },
+        child: const SplashScreen(),
       ),
     );
   }
